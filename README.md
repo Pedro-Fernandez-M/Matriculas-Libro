@@ -6,6 +6,8 @@ Esta version esta orientada a uso administrativo y visualizacion rapida de datos
 ## Demo
 
 - Ejecucion local: abre `matriculas_fenner.html` en tu navegador.
+- Usuario: `liceo`
+- Clave: `2026`
 - Demo online recomendada: publica este proyecto con GitHub Pages.
 
 ## Tecnologias usadas
