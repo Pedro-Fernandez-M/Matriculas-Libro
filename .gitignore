@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+
+# Optional: private spreadsheets
+# If you have sensitive Excel files, move them to a private folder and ignore it.
+# datos_privados/
